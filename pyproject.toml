@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netscan-pro"
+version = "0.1.0"
+description = "Scanner de rede rápido e multiplataforma (descoberta + varredura de portas) em Python assíncrono."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name="Robson Garcia"}]
+license = {text = "MIT"}
+keywords = ["network", "scanner", "port-scan", "discovery", "asyncio"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent"
+]
+
+[project.scripts]
+netscan = "netscan.cli:main"
